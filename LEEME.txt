@@ -1,31 +1,18 @@
 PETANCA AL SOL
+Descomprime el ZIP y abre Petanca-al-Sol.html para jugar. Este archivo contiene
+todos los recursos, incluidos los iconos. Solo necesitas conexión para compartir
+el juego por WhatsApp y abrir los enlaces de otros jugadores.
 
-Para jugar, descomprime el ZIP y abre Petanca-al-Sol.html en tu navegador.
-Esta copia portátil incluye las imágenes, la fuente, los estilos y el código.
-Puedes jugar sin conexión. Para abrir WhatsApp y sus enlaces necesitas internet.
+La carpeta codigo incluye la versión editable. Para alojar el juego en tu web,
+copia todo su contenido al mismo directorio en el servidor. El archivo principal
+es index.html. Si conservas los archivos de la edición anterior, sustituye también
+game.js para que las futuras copias sin conexión incluyan los iconos.
 
-Controles
-Arrastra hacia arriba con el dedo o el ratón. Suelta para lanzar.
-Con teclado, apunta con las flechas y pulsa la barra espaciadora para lanzar.
-Usa Mayús para afinar la dirección y Esc para cancelar o pausar.
+favicon.ico incluye los tamaños de 16, 32, 48 y 64 píxeles.
+favicon-32.png ofrece un icono PNG para la pestaña del navegador.
+apple-touch-icon.png es el icono de 180 × 180 para iPhone y iPad.
+La licencia de Nunito se incluye en codigo/OFL.txt.
 
-Compartir
-El botón verde de la pista prepara una invitación. Al acabar, «Compartir por
-WhatsApp» incluye el resultado y el enlace. Elige el chat y confirma el envío.
-Los enlaces de reto diario incluyen el código y la puntuación que hay que superar.
-El modo de dos jugadores se juega por turnos en el mismo dispositivo.
-
-Código y alojamiento
-La carpeta codigo contiene los archivos editables. Abre index.html para jugar
-con esta versión. Los estilos CSS están en index.html y la lógica, en game.js.
-Para alojarlo, sube el contenido de codigo a la raíz de tu sitio web estático.
-No necesitas servidor de aplicaciones, base de datos ni gestor de paquetes.
 Los enlaces de WhatsApp apuntan a la versión publicada en
 https://petanca-al-sol-t7p4.fruitycorgi18.chatgpt.site/
-Para usar otro dominio, modifica PUBLIC_GAME en game.js y og:image en index.html.
-Si cambias el código, la copia portátil no se actualiza sola. Desde la versión
-alojada puedes crear otra en Pausa > Guardar juego sin conexión.
-
-Los récords se guardan en el navegador cuando el almacenamiento local está
-disponible. No se sincronizan entre dispositivos. La licencia de la fuente
-Nunito se incluye en codigo/OFL.txt.
+Para cambiar de dominio, modifica PUBLIC_GAME en game.js y og:image en index.html.

@@ -477,11 +477,11 @@ async function downloadGame(){
  let html=window.originalGame;
  if(!html){
   if(location.protocol==='file:'){b.textContent='Abre la copia portátil incluida en el ZIP';return}
-  let files=['index.html','game.js','sol.webp','duo.webp','vertical.webp','costa.webp','n.woff'];
+  let files=['index.html','game.js','sol.webp','duo.webp','vertical.webp','costa.webp','n.woff','favicon.ico','favicon-32.png','apple-touch-icon.png'];
   let parts=await Promise.all(files.map(async (url,i)=>{
    let r=await fetch(url);if(!r.ok)throw Error();
    if(i<2)return r.text();
-   let blob=await r.blob();return new Promise((ok,fail)=>{let fr=new FileReader();fr.onload=()=>ok(fr.result);fr.onerror=fail;fr.readAsDataURL(blob)})
+   let blob=await r.blob();if(url.endsWith('.ico'))blob=blob.slice(0,blob.size,'image/x-icon');return new Promise((ok,fail)=>{let fr=new FileReader();fr.onload=()=>ok(fr.result);fr.onerror=fail;fr.readAsDataURL(blob)})
   }));
   html=parts[0].replace(/<meta property="og:image"[^>]*>/,'').replace('</head>','<!-- '+await (await fetch('OFL.txt')).text()+' -->\n</head>');for(let i=2;i<files.length;i++)html=html.replaceAll(files[i],parts[i]);
   html=html.replace('<script src="game.js"><\/script>',()=>'<script>window.originalGame="<!doctype html>"+document.documentElement.outerHTML+"\\n";\n'+parts[1]+'<\/script>');
